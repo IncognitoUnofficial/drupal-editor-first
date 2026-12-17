@@ -1,0 +1,4 @@
+interface:
+  display_name: "Drupal Editor-First"
+  short_description: "Native Drupal builds with clear editing workflows"
+  default_prompt: "Use $drupal-editor-first to review or improve this Drupal site while preserving content and keeping editing straightforward."
